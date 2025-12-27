@@ -1,0 +1,27 @@
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 500px;
+  min-height: 500px;
+  margin: 0 auto;
+  gap: 10px;
+}
+
+.form > * {
+  padding: 10px;
+}
+
+.Location_wrapper {
+  padding: 0;
+}
+
+.select_wrap {
+  padding: 10px;
+}
